@@ -1,0 +1,52 @@
+body {
+    background-color: white;
+    font-family: Georgia, serif;
+    padding: 20px;
+}
+
+.contenedor {
+    border: 3px solid #a17be8;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+#titulo {
+    background-color: #6025a0;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 36px;
+}
+
+.parrafo {
+    background-color: #ded5fa;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.subtitulo {
+    background-color: #ffed99;
+    color: #310b65;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 28px;
+}
+
+.lista {
+    background-color: #dff2d8;
+    padding: 15px 40px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+#boton {
+    background-color: #6025a0;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
