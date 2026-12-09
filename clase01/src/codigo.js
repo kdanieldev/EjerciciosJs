@@ -38,8 +38,10 @@ const numMayor = numeros6.find(n => n > 20);
 console.log(numMayor);
 
 
-
-
+//Ejer7
+const numeros7 = [4, 8, 15, -3, 20];
+const numNegativo = numeros7.some(n => n < 0);
+console.log(numNegativo);
 
 
 
