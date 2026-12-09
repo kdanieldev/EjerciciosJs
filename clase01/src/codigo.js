@@ -17,6 +17,11 @@ const numerosSuma = numeros3.reduce((acumulador, numero) => acumulador + numero)
 console.log(numerosSuma);
 
 
+//Ejer4
+const nombres4 = ["Ana", "Pedro", "Lucía", "Marcos"];
+const nombresMayus = nombres4.map(n => n.toUpperCase());
+console.log(nombresMayus);
+
 
 
 
