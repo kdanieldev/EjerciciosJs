@@ -56,12 +56,11 @@ const verde = colores.includes("verde");
 console.log(verde);
 
 
-
-
-
-
-
-
+//Ejer10
+const notas10 = [6, 8, 4, 10, 7];
+const mediaAritmetica = notas10.reduce((acumulador, nota) => acumulador + nota);
+const media = mediaAritmetica / notas10.length;
+console.log(media);
 
 
 
