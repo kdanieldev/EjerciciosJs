@@ -23,6 +23,14 @@ const nombresMayus = nombres4.map(n => n.toUpperCase());
 console.log(nombresMayus);
 
 
+//Ejer5
+const palabras5 = [
+    "sol", "ventana", "mesa",
+    "ordenador", "casa", "teclado"
+];
+const palabrasLetras = palabras5.filter(p => p.length > 5);
+console.log(palabrasLetras);
+
 
 
 
