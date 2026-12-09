@@ -63,6 +63,17 @@ const media = mediaAritmetica / notas10.length;
 console.log(media);
 
 
+//Ejer11
+const palabras11 = ["JavaScript", "HTML", "CSS", "React"];
+const numCaracteres = palabras11.map(p => p.length);
+console.log(numCaracteres);
+
+
+
+
+
+
+
 
 
 
