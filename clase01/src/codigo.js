@@ -32,6 +32,10 @@ const palabrasLetras = palabras5.filter(p => p.length > 5);
 console.log(palabrasLetras);
 
 
+// Ejer6
+const numeros6 = [5, 12, 18, 25, 30, 8];
+const numMayor = numeros6.find(n => n > 20);
+console.log(numMayor);
 
 
 
