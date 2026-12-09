@@ -11,6 +11,11 @@ const numerosPares = numeros2.filter(n => n % 2 === 0);
 console.log(numerosPares);
 
 
+//Ejer 3
+const numeros3 = [10, 20, 30, 40, 50];
+const numerosSuma = numeros3.reduce((acumulador, numero) => acumulador + numero);
+console.log(numerosSuma);
+
 
 
 
