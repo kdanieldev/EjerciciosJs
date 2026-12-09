@@ -69,8 +69,11 @@ const numCaracteres = palabras11.map(p => p.length);
 console.log(numCaracteres);
 
 
-
-
+//Ejer12
+const frutas1 = ["manzana", "pera", "kiwi", "naranja"];
+const frutas2 = ["plátano", "kiwi", "manzana", "uva"];
+const frutasComun = frutas1.filter(f => frutas2.includes(f));
+console.log(frutasComun);
 
 
 
