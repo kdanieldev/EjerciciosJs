@@ -5,7 +5,10 @@ const numerosDupli = numeros1.map(n => n * 2);
 console.log(numerosDupli);
 
 
-
+//Ejer 2
+const numeros2 = [1, 4, 7, 8, 12, 15, 20];
+const numerosPares = numeros2.filter(n => n % 2 === 0);
+console.log(numerosPares);
 
 
 
