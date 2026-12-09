@@ -44,6 +44,10 @@ const numNegativo = numeros7.some(n => n < 0);
 console.log(numNegativo);
 
 
+//Ejer8
+const notas8 = [7, 8, 5, 9, 4, 6];
+const comprobarNotas = notas8.every(n => n >= 5)
+console.log(comprobarNotas);
 
 
 
