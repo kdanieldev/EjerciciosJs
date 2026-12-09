@@ -50,6 +50,15 @@ const comprobarNotas = notas8.every(n => n >= 5)
 console.log(comprobarNotas);
 
 
+//EJer9
+const colores = ["rojo", "azul", "verde", "amarillo"];
+const verde = colores.includes("verde");
+console.log(verde);
+
+
+
+
+
 
 
 
