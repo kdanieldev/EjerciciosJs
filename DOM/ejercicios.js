@@ -8,3 +8,7 @@ console.log(document.getElementById("tablon").childElementCount);
 for (const h of document.getElementsByTagName("h3")) {
     console.log(h);
 }
+
+
+//Ejer3
+console.log(document.getElementsByName("categoria")[0].options.length);
