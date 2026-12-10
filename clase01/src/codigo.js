@@ -82,6 +82,14 @@ const numerosCuadrados = numeros13.filter(n => n % 2 === 0).map(n => n * n);
 console.log(numerosCuadrados);
 
 
+//Ejer14
+const frutas = [
+    "manzana", "pera", "manzana",
+    "kiwi", "pera", "manzana"
+];
+
+
+
 
 
 
