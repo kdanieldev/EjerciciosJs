@@ -12,3 +12,10 @@ for (const h of document.getElementsByTagName("h3")) {
 
 //Ejer3
 console.log(document.getElementsByName("categoria")[0].options.length);
+
+
+//Ejer4
+let noExiste = document.getElementById("NoExiste");
+console.log(noExiste.textContent);
+
+
