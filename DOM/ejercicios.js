@@ -21,3 +21,10 @@ console.log(noExiste);
 
 //Ejer5
 console.log(document.querySelector(".anuncios").children.length);
+
+
+//Ejer6
+const anunciosLista = document.querySelectorAll('[data-cat="venta"]');
+for (a of anunciosLista) {
+    a.classList.add("marcado");
+}
