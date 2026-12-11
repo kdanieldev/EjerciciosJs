@@ -19,3 +19,5 @@ let noExiste = document.getElementById("NoExiste");
 console.log(noExiste);
 
 
+//Ejer5
+console.log(document.querySelector(".anuncios").children.length);
